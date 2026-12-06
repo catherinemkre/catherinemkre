@@ -12,5 +12,5 @@ I'm a Data Analyst with over 7 years of experience in education, special educati
 
 * **[Bellabeat Smart Device Usage Analysis](./bellabeat-smart-device-analysis)** *(Google Sheets, BigQuery SQL, Tableau)*  
   Analyzed 31 days of consumer fitness tracker data to uncover daily wear habits, peak activity windows, and sleep patterns—translating behavioral trends into marketing recommendations for Bellabeat's wellness products.
-* **[Austin Animal Center Shelter Outcomes Analysis]([https://github.com](https://github.com/catherinemkre/catherinemkre.github.io))** *(Google Sheets, BigQuery SQL, Tableau)*  
+* **[Austin Animal Center Shelter Outcomes Analysis]([https://github.com](https://github.com/catherinemkre/catherinemkre.github.io)** *(Google Sheets, BigQuery SQL, Tableau)*  
   Analyzed historical outcome data for the animal shelter to make recommendations to increase positive placements.
